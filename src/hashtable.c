@@ -59,6 +59,7 @@ SNode **ht_search(HashTable *htable, SNode *needle, int (*eq)(SNode *, SNode *))
     return NULL;
 }
 
+/* Not tested */
 SNode *ht_delete(HashTable *htable, SNode *key, int (*eq)(SNode *, SNode *)) {
     SNode **parent_next = ht_search(htable, key, eq);
     SNode *cur = *parent_next;
